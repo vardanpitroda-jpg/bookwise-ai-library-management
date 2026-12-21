@@ -8,8 +8,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from sqlalchemy import Engine
 
-from src.config import CATALOG_CSV_PATH, COLORS
-from src.ml.recommender import BookRecommender
+from src.config import COLORS
 from src.permissions import Actor
 from src.services.analytics import (
     get_dashboard_kpis,
@@ -21,6 +20,7 @@ from src.services.analytics import (
     get_popular_categories_df,
 )
 from src.services.reservations import list_reservations
+from src.ui.ai_recommender import load_fitted_recommender
 from src.ui.components import render_page_header
 
 
@@ -147,7 +147,7 @@ def render_reports_page(engine: Engine, actor: Actor) -> None:
             st.info("No reservations recorded.")
 
     with tab_ai:
-        rec = BookRecommender.from_csv(CATALOG_CSV_PATH)
+        rec = load_fitted_recommender()
         sample_seeds = ["BK-AI-003", "BK-CS-001", "BK-EC-002"]
         rows = []
         for sc in sample_seeds:

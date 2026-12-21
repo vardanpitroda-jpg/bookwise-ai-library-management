@@ -10,15 +10,7 @@ from sqlalchemy import Engine
 
 from src.config import COLORS, FINE_CURRENCY_SYMBOL
 from src.permissions import Actor
-from src.services.analytics import (
-    get_dashboard_kpis,
-    get_monthly_borrowing_df,
-    get_most_borrowed_books_df,
-    get_overdue_report_df,
-    get_popular_categories_df,
-    get_recent_transactions,
-    get_upcoming_due_dates,
-)
+from src.ui.cache import load_dashboard_bundle
 from src.ui.components import render_kpi_card, render_page_header
 
 
@@ -34,7 +26,15 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
         actor=actor,
     )
 
-    kpis = get_dashboard_kpis(engine)
+    (
+        kpis,
+        monthly_df,
+        cat_df_all,
+        top_books,
+        overdue_df,
+        recent,
+        upcoming,
+    ) = load_dashboard_bundle(engine)
 
     # Row 1: 6 KPI Cards (3x2 on narrower screens via clean 3+3 or 6 columns)
     row1 = st.columns(3, gap="medium")
@@ -128,7 +128,6 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
     c_left, c_right = st.columns([1.25, 1], gap="large")
     with c_left:
         st.markdown('<div class="bw-section-title">Borrowing Activity by Month</div>', unsafe_allow_html=True)
-        monthly_df = get_monthly_borrowing_df(engine)
         if monthly_df.empty:
             st.info("No borrowing activity recorded yet.")
         else:
@@ -164,7 +163,7 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
 
     with c_right:
         st.markdown('<div class="bw-section-title">Most Popular Categories</div>', unsafe_allow_html=True)
-        cat_df = get_popular_categories_df(engine).head(8)
+        cat_df = cat_df_all.head(8)
         if cat_df.empty:
             st.info("No category borrowing statistics yet.")
         else:
@@ -192,7 +191,6 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
     b_left, b_right = st.columns([1, 1], gap="large")
     with b_left:
         st.markdown('<div class="bw-section-title">Most Borrowed Books</div>', unsafe_allow_html=True)
-        top_books = get_most_borrowed_books_df(engine, limit=8)
         if top_books.empty:
             st.info("No loans recorded yet.")
         else:
@@ -213,7 +211,6 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
 
     with b_right:
         st.markdown('<div class="bw-section-title">Overdue Returns</div>', unsafe_allow_html=True)
-        overdue_df = get_overdue_report_df(engine)
         if overdue_df.empty:
             st.success("All active loans are currently within their due dates!")
         else:
@@ -236,7 +233,6 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
     t_left, t_right = st.columns([1.2, 0.8], gap="large")
     with t_left:
         st.markdown('<div class="bw-section-title">Recent Transactions</div>', unsafe_allow_html=True)
-        recent = get_recent_transactions(engine, limit=8)
         if recent:
             st.dataframe(
                 pd.DataFrame(recent).rename(
@@ -259,7 +255,6 @@ def render_dashboard(engine: Engine, actor: Actor) -> None:
 
     with t_right:
         st.markdown('<div class="bw-section-title">Upcoming Due Dates (Next 7 Days)</div>', unsafe_allow_html=True)
-        upcoming = get_upcoming_due_dates(engine, days_ahead=7)
         if upcoming:
             st.dataframe(
                 pd.DataFrame(upcoming)[["title", "member_name", "due_date", "days_left"]].rename(

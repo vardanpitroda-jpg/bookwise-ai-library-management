@@ -49,13 +49,9 @@ def search_books(
     availability: str = "all",
     include_archived: bool = False,
 ) -> list[dict[str, object]]:
-    """Search titles and aggregate live physical copy counts from the database."""
+    """Search titles and aggregate live physical copy counts via SQL GROUP BY."""
     with session_scope(engine) as session:
-        stmt = (
-            select(Book)
-            .options(joinedload(Book.category), joinedload(Book.copies))
-            .order_by(Book.title)
-        )
+        stmt = select(Book).options(joinedload(Book.category)).order_by(Book.title)
         if not include_archived:
             stmt = stmt.where(Book.is_archived.is_(False))
         if category_name and category_name != "All Categories":
@@ -72,7 +68,18 @@ def search_books(
                     Book.description.ilike(pattern),
                 )
             )
-        books = session.execute(stmt).unique().scalars().all()
+        books = session.execute(stmt).scalars().all()
+        if not books:
+            return []
+
+        # Single grouped SQL count across all copy statuses (avoids hydrating 500+ ORM objects)
+        copy_counts_rows = session.execute(
+            select(BookCopy.book_id, BookCopy.status, func.count(BookCopy.id))
+            .group_by(BookCopy.book_id, BookCopy.status)
+        ).all()
+        copy_counts: dict[int, dict[str, int]] = {}
+        for bid, st, cnt in copy_counts_rows:
+            copy_counts.setdefault(int(bid), {})[str(st)] = int(cnt)
 
         # Active reservation counts per book
         res_counts_rows = session.execute(
@@ -80,16 +87,16 @@ def search_books(
             .where(Reservation.status.in_(ACTIVE_RES_STATUSES))
             .group_by(Reservation.book_id)
         ).all()
-        res_counts = {bid: int(cnt) for bid, cnt in res_counts_rows}
+        res_counts = {int(bid): int(cnt) for bid, cnt in res_counts_rows}
 
         results: list[dict[str, object]] = []
         for b in books:
-            active_copies = [c for c in b.copies if c.status != COPY_ARCHIVED]
-            avail_count = sum(1 for c in active_copies if c.status == COPY_AVAILABLE)
-            issued_count = sum(1 for c in active_copies if c.status == COPY_ISSUED)
-            reserved_count = sum(1 for c in active_copies if c.status == COPY_RESERVED)
-            archived_count = sum(1 for c in b.copies if c.status == COPY_ARCHIVED)
-            total_physical = len(active_copies)
+            cmap = copy_counts.get(b.id, {})
+            avail_count = cmap.get(COPY_AVAILABLE, 0)
+            issued_count = cmap.get(COPY_ISSUED, 0)
+            reserved_count = cmap.get(COPY_RESERVED, 0)
+            archived_count = cmap.get(COPY_ARCHIVED, 0)
+            total_physical = avail_count + issued_count + reserved_count
 
             if availability == "available" and avail_count == 0:
                 continue

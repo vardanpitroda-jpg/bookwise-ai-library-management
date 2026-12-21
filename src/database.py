@@ -30,11 +30,13 @@ def _sessions_root() -> Path:
 
 
 def _configure_sqlite_connection(dbapi_connection, _connection_record) -> None:
-    """Enforce foreign keys and safe busy timeout on every SQLite connection."""
+    """Enforce foreign keys, safe busy timeout, and fast in-memory page cache."""
     cursor = dbapi_connection.cursor()
     cursor.execute("PRAGMA foreign_keys = ON;")
     cursor.execute("PRAGMA busy_timeout = 5000;")
     cursor.execute("PRAGMA synchronous = NORMAL;")
+    cursor.execute("PRAGMA temp_store = MEMORY;")
+    cursor.execute("PRAGMA cache_size = -16000;")
     cursor.close()
 
 

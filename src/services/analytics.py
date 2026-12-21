@@ -24,46 +24,56 @@ from src.models import AuditLog, Book, BookCopy, Category, Loan, Member, Reserva
 
 
 def get_dashboard_kpis(engine: Engine) -> dict[str, int]:
-    """Compute all dashboard KPI counts directly from the live SQLite database."""
+    """Compute all dashboard KPI counts directly from the live SQLite database.
+
+    Uses consolidated GROUP BY / conditional aggregate queries for minimal latency.
+    """
+    from sqlalchemy import case
+
     today = date.today()
     with session_scope(engine) as session:
         total_titles = session.execute(
             select(func.count(Book.id)).where(Book.is_archived.is_(False))
         ).scalar() or 0
-        total_copies = session.execute(
-            select(func.count(BookCopy.id)).where(BookCopy.status != COPY_ARCHIVED)
-        ).scalar() or 0
-        available_copies = session.execute(
-            select(func.count(BookCopy.id)).where(BookCopy.status == COPY_AVAILABLE)
-        ).scalar() or 0
-        reserved_copies = session.execute(
-            select(func.count(BookCopy.id)).where(BookCopy.status == COPY_RESERVED)
-        ).scalar() or 0
-        issued_copies = session.execute(
-            select(func.count(BookCopy.id)).where(BookCopy.status == COPY_ISSUED)
-        ).scalar() or 0
+
+        copy_counts = dict(
+            session.execute(
+                select(BookCopy.status, func.count(BookCopy.id))
+                .where(BookCopy.status != COPY_ARCHIVED)
+                .group_by(BookCopy.status)
+            ).all()
+        )
+        available_copies = int(copy_counts.get(COPY_AVAILABLE, 0))
+        reserved_copies = int(copy_counts.get(COPY_RESERVED, 0))
+        issued_copies = int(copy_counts.get(COPY_ISSUED, 0))
+        total_copies = available_copies + reserved_copies + issued_copies
+
         active_members = session.execute(
             select(func.count(Member.id)).where(Member.status == MEMBER_ACTIVE)
         ).scalar() or 0
-        active_loans = session.execute(
-            select(func.count(Loan.id)).where(Loan.status == LOAN_ACTIVE)
-        ).scalar() or 0
-        overdue_loans = session.execute(
-            select(func.count(Loan.id)).where(Loan.status == LOAN_ACTIVE, Loan.due_date < today)
-        ).scalar() or 0
+
+        loan_row = session.execute(
+            select(
+                func.count(Loan.id),
+                func.coalesce(func.sum(case((Loan.due_date < today, 1), else_=0)), 0),
+            ).where(Loan.status == LOAN_ACTIVE)
+        ).one()
+        active_loans = int(loan_row[0] or 0)
+        overdue_loans = int(loan_row[1] or 0)
+
         active_reservations = session.execute(
             select(func.count(Reservation.id)).where(Reservation.status.in_(ACTIVE_RES_STATUSES))
         ).scalar() or 0
 
     return {
         "total_titles": int(total_titles),
-        "total_copies": int(total_copies),
-        "available_copies": int(available_copies),
-        "reserved_copies": int(reserved_copies),
-        "issued_copies": int(issued_copies),
+        "total_copies": total_copies,
+        "available_copies": available_copies,
+        "reserved_copies": reserved_copies,
+        "issued_copies": issued_copies,
         "active_members": int(active_members),
-        "active_loans": int(active_loans),
-        "overdue_loans": int(overdue_loans),
+        "active_loans": active_loans,
+        "overdue_loans": overdue_loans,
         "active_reservations": int(active_reservations),
     }
 

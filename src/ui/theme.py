@@ -10,9 +10,7 @@ def inject_theme_css() -> None:
     st.markdown(
         """
         <style>
-        /* Import Inter cleanly with solid system fallbacks */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
+        /* Fast zero-network system UI font stack (no render-blocking CDN @import) */
         :root {
             --bw-bg: #F8F9FC;
             --bw-card: #FFFFFF;
