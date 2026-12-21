@@ -1,0 +1,673 @@
+member_code,member_department,book_code,book_category,interaction_type,rating,interaction_date
+MEM-0001,Computer Science,BK-AI-001,Artificial Intelligence & ML,borrow,4,2025-12-12
+MEM-0001,Computer Science,BK-MA-013,Mathematics,borrow,3,2026-01-10
+MEM-0001,Computer Science,BK-CS-012,Computer Science,borrow,5,2026-02-27
+MEM-0001,Computer Science,BK-AI-010,Artificial Intelligence & ML,borrow,5,2026-03-15
+MEM-0001,Computer Science,BK-AI-009,Artificial Intelligence & ML,bookmark,5,2026-03-27
+MEM-0001,Computer Science,BK-AI-004,Artificial Intelligence & ML,bookmark,5,2026-04-03
+MEM-0001,Computer Science,BK-MA-011,Mathematics,borrow,3,2026-04-08
+MEM-0001,Computer Science,BK-CS-013,Computer Science,rating,4,2026-04-19
+MEM-0001,Computer Science,BK-CS-001,Computer Science,borrow,4,2026-05-12
+MEM-0001,Computer Science,BK-CS-005,Computer Science,borrow,5,2026-05-13
+MEM-0001,Computer Science,BK-HP-011,History & Philosophy,rating,4,2026-05-19
+MEM-0002,Data Science & AI,BK-AI-015,Artificial Intelligence & ML,borrow,5,2025-08-08
+MEM-0002,Data Science & AI,BK-DS-003,Data Science & Statistics,bookmark,5,2025-10-14
+MEM-0002,Data Science & AI,BK-EC-009,Business & Economics,borrow,4,2026-01-13
+MEM-0002,Data Science & AI,BK-EC-007,Business & Economics,borrow,4,2026-04-14
+MEM-0002,Data Science & AI,BK-AI-014,Artificial Intelligence & ML,borrow,4,2026-05-12
+MEM-0002,Data Science & AI,BK-AI-009,Artificial Intelligence & ML,borrow,4,2026-05-27
+MEM-0002,Data Science & AI,BK-MA-015,Mathematics,borrow,4,2026-05-31
+MEM-0003,Electronics & Comm.,BK-EE-015,Electrical & Electronics,borrow,5,2025-09-10
+MEM-0003,Electronics & Comm.,BK-PH-014,Physics & Astronomy,rating,5,2025-10-23
+MEM-0003,Electronics & Comm.,BK-EE-011,Electrical & Electronics,borrow,4,2025-11-01
+MEM-0003,Electronics & Comm.,BK-AI-003,Artificial Intelligence & ML,borrow,4,2025-11-19
+MEM-0003,Electronics & Comm.,BK-CS-009,Computer Science,borrow,5,2025-12-03
+MEM-0003,Electronics & Comm.,BK-CS-006,Computer Science,borrow,4,2026-01-25
+MEM-0003,Electronics & Comm.,BK-CS-010,Computer Science,borrow,5,2026-03-16
+MEM-0003,Electronics & Comm.,BK-CS-012,Computer Science,rating,4,2026-03-28
+MEM-0003,Electronics & Comm.,BK-PH-004,Physics & Astronomy,borrow,4,2026-04-29
+MEM-0003,Electronics & Comm.,BK-CS-007,Computer Science,borrow,5,2026-05-13
+MEM-0004,Mechanical Engg.,BK-PH-013,Physics & Astronomy,borrow,5,2025-10-25
+MEM-0004,Mechanical Engg.,BK-PH-005,Physics & Astronomy,borrow,5,2025-11-24
+MEM-0004,Mechanical Engg.,BK-PH-008,Physics & Astronomy,borrow,4,2026-02-02
+MEM-0004,Mechanical Engg.,BK-EV-011,Environmental Science,borrow,4,2026-05-08
+MEM-0004,Mechanical Engg.,BK-PH-002,Physics & Astronomy,borrow,5,2026-05-20
+MEM-0004,Mechanical Engg.,BK-PH-003,Physics & Astronomy,borrow,5,2026-05-26
+MEM-0005,Mathematics,BK-DS-013,Data Science & Statistics,borrow,5,2025-08-13
+MEM-0005,Mathematics,BK-EC-015,Business & Economics,borrow,3,2025-08-17
+MEM-0005,Mathematics,BK-DS-011,Data Science & Statistics,rating,5,2025-09-04
+MEM-0005,Mathematics,BK-EC-007,Business & Economics,borrow,4,2025-09-23
+MEM-0005,Mathematics,BK-PH-015,Physics & Astronomy,borrow,5,2025-09-24
+MEM-0005,Mathematics,BK-CS-005,Computer Science,rating,3,2025-10-07
+MEM-0005,Mathematics,BK-MA-006,Mathematics,borrow,5,2025-12-04
+MEM-0005,Mathematics,BK-MA-011,Mathematics,borrow,4,2026-01-11
+MEM-0005,Mathematics,BK-DS-012,Data Science & Statistics,bookmark,5,2026-05-20
+MEM-0006,Physics,BK-MA-004,Mathematics,rating,5,2025-10-09
+MEM-0006,Physics,BK-PH-012,Physics & Astronomy,bookmark,5,2026-02-04
+MEM-0006,Physics,BK-EE-013,Electrical & Electronics,borrow,4,2026-02-18
+MEM-0006,Physics,BK-MA-009,Mathematics,borrow,5,2026-03-06
+MEM-0006,Physics,BK-ME-011,Mechanical Engineering,borrow,2,2026-03-11
+MEM-0006,Physics,BK-HP-011,History & Philosophy,rating,3,2026-05-29
+MEM-0007,Economics & Business,BK-HP-009,History & Philosophy,rating,4,2025-08-11
+MEM-0007,Economics & Business,BK-HP-013,History & Philosophy,bookmark,3,2025-09-03
+MEM-0007,Economics & Business,BK-HP-010,History & Philosophy,rating,2,2025-09-04
+MEM-0007,Economics & Business,BK-EC-006,Business & Economics,borrow,5,2025-12-08
+MEM-0007,Economics & Business,BK-DS-010,Data Science & Statistics,borrow,5,2026-01-15
+MEM-0007,Economics & Business,BK-DS-008,Data Science & Statistics,rating,4,2026-01-27
+MEM-0007,Economics & Business,BK-HP-015,History & Philosophy,borrow,4,2026-04-03
+MEM-0007,Economics & Business,BK-EC-005,Business & Economics,borrow,4,2026-04-29
+MEM-0008,Psychology,BK-LT-009,Literature & World Fiction,bookmark,5,2025-08-15
+MEM-0008,Psychology,BK-PS-002,Psychology & Cognitive Science,borrow,5,2025-09-26
+MEM-0008,Psychology,BK-DS-005,Data Science & Statistics,borrow,4,2025-11-25
+MEM-0008,Psychology,BK-PS-006,Psychology & Cognitive Science,borrow,4,2026-01-10
+MEM-0008,Psychology,BK-PS-005,Psychology & Cognitive Science,bookmark,5,2026-05-06
+MEM-0008,Psychology,BK-EC-007,Business & Economics,borrow,5,2026-05-26
+MEM-0008,Psychology,BK-EC-013,Business & Economics,borrow,4,2026-05-31
+MEM-0009,Computer Science,BK-AI-009,Artificial Intelligence & ML,borrow,4,2025-08-07
+MEM-0009,Computer Science,BK-CS-006,Computer Science,borrow,4,2025-08-20
+MEM-0009,Computer Science,BK-HP-007,History & Philosophy,borrow,3,2025-10-04
+MEM-0009,Computer Science,BK-CS-009,Computer Science,bookmark,5,2025-10-19
+MEM-0009,Computer Science,BK-CS-013,Computer Science,rating,5,2025-10-28
+MEM-0009,Computer Science,BK-PH-002,Physics & Astronomy,borrow,3,2026-02-13
+MEM-0009,Computer Science,BK-PH-014,Physics & Astronomy,borrow,3,2026-04-26
+MEM-0009,Computer Science,BK-DS-006,Data Science & Statistics,borrow,4,2026-05-09
+MEM-0010,Data Science & AI,BK-MA-007,Mathematics,rating,4,2025-11-04
+MEM-0010,Data Science & AI,BK-AI-008,Artificial Intelligence & ML,rating,4,2025-11-14
+MEM-0010,Data Science & AI,BK-CS-005,Computer Science,borrow,5,2025-11-26
+MEM-0010,Data Science & AI,BK-DS-005,Data Science & Statistics,borrow,5,2026-01-13
+MEM-0010,Data Science & AI,BK-CS-003,Computer Science,borrow,4,2026-01-18
+MEM-0010,Data Science & AI,BK-DS-009,Data Science & Statistics,borrow,5,2026-02-28
+MEM-0010,Data Science & AI,BK-DS-008,Data Science & Statistics,borrow,5,2026-03-31
+MEM-0010,Data Science & AI,BK-MA-008,Mathematics,borrow,4,2026-04-15
+MEM-0011,Electronics & Comm.,BK-CS-014,Computer Science,rating,5,2025-08-11
+MEM-0011,Electronics & Comm.,BK-EE-011,Electrical & Electronics,borrow,4,2025-11-02
+MEM-0011,Electronics & Comm.,BK-MA-001,Mathematics,rating,4,2025-12-13
+MEM-0011,Electronics & Comm.,BK-AI-010,Artificial Intelligence & ML,borrow,4,2025-12-20
+MEM-0011,Electronics & Comm.,BK-EE-014,Electrical & Electronics,borrow,5,2026-02-26
+MEM-0011,Electronics & Comm.,BK-CS-008,Computer Science,borrow,4,2026-05-19
+MEM-0012,Mechanical Engg.,BK-ME-011,Mechanical Engineering,borrow,5,2025-08-20
+MEM-0012,Mechanical Engg.,BK-PH-008,Physics & Astronomy,borrow,5,2025-09-18
+MEM-0012,Mechanical Engg.,BK-DS-001,Data Science & Statistics,borrow,3,2025-09-30
+MEM-0012,Mechanical Engg.,BK-PH-005,Physics & Astronomy,rating,5,2025-10-13
+MEM-0012,Mechanical Engg.,BK-PH-011,Physics & Astronomy,rating,5,2025-12-22
+MEM-0012,Mechanical Engg.,BK-ME-001,Mechanical Engineering,rating,5,2026-01-11
+MEM-0012,Mechanical Engg.,BK-MA-008,Mathematics,borrow,4,2026-03-07
+MEM-0012,Mechanical Engg.,BK-MA-009,Mathematics,borrow,4,2026-03-08
+MEM-0012,Mechanical Engg.,BK-ME-010,Mechanical Engineering,rating,4,2026-04-30
+MEM-0012,Mechanical Engg.,BK-PH-012,Physics & Astronomy,rating,5,2026-05-19
+MEM-0012,Mechanical Engg.,BK-MA-001,Mathematics,borrow,4,2026-05-23
+MEM-0013,Mathematics,BK-CS-011,Computer Science,borrow,4,2025-10-09
+MEM-0013,Mathematics,BK-MA-010,Mathematics,borrow,4,2025-10-14
+MEM-0013,Mathematics,BK-EE-003,Electrical & Electronics,borrow,4,2025-11-22
+MEM-0013,Mathematics,BK-EC-013,Business & Economics,borrow,3,2025-12-22
+MEM-0013,Mathematics,BK-DS-003,Data Science & Statistics,borrow,4,2026-04-13
+MEM-0013,Mathematics,BK-DS-009,Data Science & Statistics,borrow,4,2026-04-23
+MEM-0013,Mathematics,BK-PH-007,Physics & Astronomy,borrow,4,2026-04-26
+MEM-0013,Mathematics,BK-MA-004,Mathematics,borrow,5,2026-05-02
+MEM-0013,Mathematics,BK-EE-009,Electrical & Electronics,borrow,2,2026-05-19
+MEM-0014,Physics,BK-MA-013,Mathematics,borrow,5,2025-08-09
+MEM-0014,Physics,BK-PH-011,Physics & Astronomy,borrow,5,2025-08-26
+MEM-0014,Physics,BK-EV-004,Environmental Science,borrow,4,2025-09-04
+MEM-0014,Physics,BK-MA-009,Mathematics,bookmark,4,2025-10-19
+MEM-0014,Physics,BK-MA-006,Mathematics,rating,5,2026-01-19
+MEM-0014,Physics,BK-PS-012,Psychology & Cognitive Science,borrow,4,2026-04-04
+MEM-0014,Physics,BK-PS-008,Psychology & Cognitive Science,borrow,4,2026-04-23
+MEM-0015,Economics & Business,BK-EC-015,Business & Economics,bookmark,5,2025-09-15
+MEM-0015,Economics & Business,BK-HP-007,History & Philosophy,borrow,4,2025-10-03
+MEM-0015,Economics & Business,BK-DS-008,Data Science & Statistics,bookmark,5,2025-10-04
+MEM-0015,Economics & Business,BK-EC-004,Business & Economics,bookmark,5,2025-10-25
+MEM-0015,Economics & Business,BK-EC-012,Business & Economics,borrow,5,2025-11-02
+MEM-0015,Economics & Business,BK-EV-008,Environmental Science,borrow,3,2025-11-10
+MEM-0015,Economics & Business,BK-EC-006,Business & Economics,borrow,5,2025-11-14
+MEM-0015,Economics & Business,BK-EC-010,Business & Economics,borrow,5,2025-11-18
+MEM-0015,Economics & Business,BK-DS-009,Data Science & Statistics,borrow,5,2026-02-03
+MEM-0015,Economics & Business,BK-DS-001,Data Science & Statistics,borrow,4,2026-03-13
+MEM-0015,Economics & Business,BK-DS-002,Data Science & Statistics,rating,4,2026-03-15
+MEM-0016,Psychology,BK-LT-001,Literature & World Fiction,borrow,5,2025-10-06
+MEM-0016,Psychology,BK-LT-014,Literature & World Fiction,borrow,4,2025-10-23
+MEM-0016,Psychology,BK-LT-010,Literature & World Fiction,borrow,5,2025-12-07
+MEM-0016,Psychology,BK-AI-012,Artificial Intelligence & ML,borrow,3,2025-12-08
+MEM-0016,Psychology,BK-PS-004,Psychology & Cognitive Science,rating,5,2026-01-10
+MEM-0016,Psychology,BK-LT-012,Literature & World Fiction,borrow,5,2026-01-17
+MEM-0016,Psychology,BK-PS-002,Psychology & Cognitive Science,borrow,5,2026-01-24
+MEM-0016,Psychology,BK-EC-009,Business & Economics,borrow,3,2026-04-02
+MEM-0016,Psychology,BK-PS-015,Psychology & Cognitive Science,bookmark,4,2026-04-04
+MEM-0016,Psychology,BK-PS-006,Psychology & Cognitive Science,borrow,4,2026-04-29
+MEM-0017,Computer Science,BK-CS-015,Computer Science,bookmark,5,2025-08-24
+MEM-0017,Computer Science,BK-HP-015,History & Philosophy,bookmark,3,2025-09-18
+MEM-0017,Computer Science,BK-PH-011,Physics & Astronomy,bookmark,4,2025-10-04
+MEM-0017,Computer Science,BK-CS-011,Computer Science,borrow,4,2025-10-30
+MEM-0017,Computer Science,BK-AI-011,Artificial Intelligence & ML,borrow,5,2025-11-25
+MEM-0017,Computer Science,BK-PH-013,Physics & Astronomy,rating,2,2025-12-14
+MEM-0017,Computer Science,BK-CS-001,Computer Science,borrow,5,2025-12-20
+MEM-0017,Computer Science,BK-AI-002,Artificial Intelligence & ML,borrow,5,2026-02-13
+MEM-0017,Computer Science,BK-AI-003,Artificial Intelligence & ML,borrow,5,2026-03-23
+MEM-0017,Computer Science,BK-DS-003,Data Science & Statistics,borrow,4,2026-05-20
+MEM-0018,Data Science & AI,BK-CS-014,Computer Science,rating,4,2025-08-15
+MEM-0018,Data Science & AI,BK-CS-003,Computer Science,borrow,4,2025-09-13
+MEM-0018,Data Science & AI,BK-AI-002,Artificial Intelligence & ML,bookmark,5,2025-09-22
+MEM-0018,Data Science & AI,BK-DS-010,Data Science & Statistics,borrow,5,2025-10-31
+MEM-0018,Data Science & AI,BK-HP-012,History & Philosophy,borrow,2,2025-12-26
+MEM-0018,Data Science & AI,BK-DS-002,Data Science & Statistics,borrow,4,2026-01-29
+MEM-0018,Data Science & AI,BK-DS-013,Data Science & Statistics,borrow,5,2026-02-26
+MEM-0018,Data Science & AI,BK-HP-005,History & Philosophy,rating,2,2026-04-02
+MEM-0019,Electronics & Comm.,BK-PH-002,Physics & Astronomy,borrow,5,2025-09-24
+MEM-0019,Electronics & Comm.,BK-CS-007,Computer Science,bookmark,4,2025-11-03
+MEM-0019,Electronics & Comm.,BK-CS-008,Computer Science,borrow,4,2025-12-08
+MEM-0019,Electronics & Comm.,BK-EE-004,Electrical & Electronics,rating,4,2026-01-28
+MEM-0019,Electronics & Comm.,BK-EE-006,Electrical & Electronics,borrow,5,2026-03-28
+MEM-0019,Electronics & Comm.,BK-CS-010,Computer Science,rating,5,2026-04-04
+MEM-0020,Mechanical Engg.,BK-EV-014,Environmental Science,borrow,4,2025-08-21
+MEM-0020,Mechanical Engg.,BK-ME-007,Mechanical Engineering,borrow,4,2025-09-27
+MEM-0020,Mechanical Engg.,BK-PH-010,Physics & Astronomy,borrow,4,2025-10-31
+MEM-0020,Mechanical Engg.,BK-PS-007,Psychology & Cognitive Science,borrow,4,2025-11-18
+MEM-0020,Mechanical Engg.,BK-PH-003,Physics & Astronomy,borrow,4,2025-11-23
+MEM-0020,Mechanical Engg.,BK-ME-003,Mechanical Engineering,rating,5,2026-01-03
+MEM-0020,Mechanical Engg.,BK-EE-007,Electrical & Electronics,borrow,5,2026-01-04
+MEM-0020,Mechanical Engg.,BK-MA-012,Mathematics,borrow,4,2026-01-13
+MEM-0020,Mechanical Engg.,BK-PH-006,Physics & Astronomy,rating,5,2026-05-13
+MEM-0021,Mathematics,BK-DS-009,Data Science & Statistics,borrow,4,2025-08-12
+MEM-0021,Mathematics,BK-MA-004,Mathematics,borrow,4,2025-11-26
+MEM-0021,Mathematics,BK-DS-015,Data Science & Statistics,borrow,5,2025-12-30
+MEM-0021,Mathematics,BK-DS-010,Data Science & Statistics,borrow,4,2026-02-01
+MEM-0021,Mathematics,BK-MA-002,Mathematics,borrow,5,2026-02-21
+MEM-0021,Mathematics,BK-MA-006,Mathematics,borrow,5,2026-03-09
+MEM-0021,Mathematics,BK-EE-015,Electrical & Electronics,borrow,2,2026-03-13
+MEM-0021,Mathematics,BK-MA-014,Mathematics,borrow,5,2026-04-22
+MEM-0021,Mathematics,BK-PH-006,Physics & Astronomy,borrow,5,2026-04-24
+MEM-0021,Mathematics,BK-DS-003,Data Science & Statistics,borrow,4,2026-05-02
+MEM-0021,Mathematics,BK-EE-009,Electrical & Electronics,rating,2,2026-05-06
+MEM-0022,Physics,BK-MA-012,Mathematics,borrow,5,2025-08-16
+MEM-0022,Physics,BK-PH-011,Physics & Astronomy,borrow,5,2025-09-07
+MEM-0022,Physics,BK-HP-007,History & Philosophy,borrow,4,2025-09-21
+MEM-0022,Physics,BK-PS-014,Psychology & Cognitive Science,borrow,2,2026-03-10
+MEM-0022,Physics,BK-MA-014,Mathematics,rating,5,2026-03-20
+MEM-0022,Physics,BK-HP-006,History & Philosophy,bookmark,4,2026-03-31
+MEM-0022,Physics,BK-PH-014,Physics & Astronomy,borrow,5,2026-04-17
+MEM-0023,Economics & Business,BK-DS-008,Data Science & Statistics,borrow,5,2025-08-23
+MEM-0023,Economics & Business,BK-HP-012,History & Philosophy,bookmark,4,2025-11-06
+MEM-0023,Economics & Business,BK-HP-006,History & Philosophy,rating,4,2025-12-03
+MEM-0023,Economics & Business,BK-DS-002,Data Science & Statistics,rating,5,2025-12-13
+MEM-0023,Economics & Business,BK-EC-010,Business & Economics,borrow,5,2026-01-12
+MEM-0023,Economics & Business,BK-EC-006,Business & Economics,borrow,5,2026-03-08
+MEM-0023,Economics & Business,BK-DS-009,Data Science & Statistics,borrow,5,2026-05-01
+MEM-0023,Economics & Business,BK-ME-013,Mechanical Engineering,borrow,3,2026-05-03
+MEM-0023,Economics & Business,BK-DS-001,Data Science & Statistics,rating,5,2026-05-29
+MEM-0024,Psychology,BK-ME-002,Mechanical Engineering,rating,2,2025-08-11
+MEM-0024,Psychology,BK-LT-015,Literature & World Fiction,rating,5,2025-08-17
+MEM-0024,Psychology,BK-HP-004,History & Philosophy,borrow,4,2025-08-28
+MEM-0024,Psychology,BK-PS-006,Psychology & Cognitive Science,bookmark,5,2025-12-12
+MEM-0024,Psychology,BK-ME-009,Mechanical Engineering,borrow,4,2026-01-03
+MEM-0024,Psychology,BK-PS-003,Psychology & Cognitive Science,borrow,5,2026-02-01
+MEM-0024,Psychology,BK-PS-002,Psychology & Cognitive Science,bookmark,5,2026-02-06
+MEM-0024,Psychology,BK-HP-001,History & Philosophy,borrow,5,2026-03-05
+MEM-0024,Psychology,BK-ME-014,Mechanical Engineering,borrow,4,2026-04-01
+MEM-0024,Psychology,BK-DS-015,Data Science & Statistics,borrow,5,2026-04-08
+MEM-0024,Psychology,BK-DS-001,Data Science & Statistics,borrow,4,2026-05-09
+MEM-0025,Computer Science,BK-MA-013,Mathematics,borrow,4,2025-08-30
+MEM-0025,Computer Science,BK-DS-007,Data Science & Statistics,borrow,4,2025-09-10
+MEM-0025,Computer Science,BK-PH-009,Physics & Astronomy,borrow,3,2025-10-29
+MEM-0025,Computer Science,BK-CS-005,Computer Science,borrow,5,2026-02-25
+MEM-0025,Computer Science,BK-AI-002,Artificial Intelligence & ML,borrow,5,2026-03-05
+MEM-0025,Computer Science,BK-PH-006,Physics & Astronomy,borrow,2,2026-03-26
+MEM-0025,Computer Science,BK-CS-007,Computer Science,borrow,4,2026-05-07
+MEM-0025,Computer Science,BK-CS-002,Computer Science,borrow,5,2026-05-26
+MEM-0026,Data Science & AI,BK-DS-004,Data Science & Statistics,borrow,5,2025-10-06
+MEM-0026,Data Science & AI,BK-DS-002,Data Science & Statistics,bookmark,5,2025-10-15
+MEM-0026,Data Science & AI,BK-DS-001,Data Science & Statistics,bookmark,5,2025-10-21
+MEM-0026,Data Science & AI,BK-AI-005,Artificial Intelligence & ML,borrow,5,2025-11-01
+MEM-0026,Data Science & AI,BK-LT-003,Literature & World Fiction,borrow,3,2025-11-13
+MEM-0026,Data Science & AI,BK-AI-006,Artificial Intelligence & ML,borrow,4,2025-12-12
+MEM-0026,Data Science & AI,BK-LT-002,Literature & World Fiction,borrow,3,2025-12-13
+MEM-0026,Data Science & AI,BK-AI-001,Artificial Intelligence & ML,bookmark,5,2026-01-31
+MEM-0026,Data Science & AI,BK-DS-007,Data Science & Statistics,borrow,4,2026-02-21
+MEM-0026,Data Science & AI,BK-LT-001,Literature & World Fiction,bookmark,2,2026-05-15
+MEM-0027,Electronics & Comm.,BK-AI-001,Artificial Intelligence & ML,borrow,4,2025-09-23
+MEM-0027,Electronics & Comm.,BK-AI-012,Artificial Intelligence & ML,borrow,5,2025-12-13
+MEM-0027,Electronics & Comm.,BK-CS-004,Computer Science,borrow,5,2026-01-16
+MEM-0027,Electronics & Comm.,BK-CS-010,Computer Science,rating,5,2026-03-04
+MEM-0027,Electronics & Comm.,BK-EE-008,Electrical & Electronics,bookmark,5,2026-04-18
+MEM-0027,Electronics & Comm.,BK-EE-003,Electrical & Electronics,rating,5,2026-04-29
+MEM-0028,Mechanical Engg.,BK-ME-011,Mechanical Engineering,borrow,5,2025-10-05
+MEM-0028,Mechanical Engg.,BK-PH-003,Physics & Astronomy,borrow,5,2025-10-06
+MEM-0028,Mechanical Engg.,BK-MA-014,Mathematics,borrow,4,2025-10-07
+MEM-0028,Mechanical Engg.,BK-ME-014,Mechanical Engineering,borrow,5,2025-11-20
+MEM-0028,Mechanical Engg.,BK-PH-008,Physics & Astronomy,borrow,5,2025-11-29
+MEM-0028,Mechanical Engg.,BK-PH-012,Physics & Astronomy,borrow,4,2025-12-08
+MEM-0028,Mechanical Engg.,BK-PH-007,Physics & Astronomy,bookmark,5,2025-12-19
+MEM-0028,Mechanical Engg.,BK-PH-002,Physics & Astronomy,rating,5,2026-02-04
+MEM-0028,Mechanical Engg.,BK-EE-008,Electrical & Electronics,borrow,3,2026-03-10
+MEM-0029,Mathematics,BK-DS-012,Data Science & Statistics,rating,5,2025-08-27
+MEM-0029,Mathematics,BK-EC-012,Business & Economics,borrow,5,2025-08-29
+MEM-0029,Mathematics,BK-DS-013,Data Science & Statistics,borrow,4,2025-09-21
+MEM-0029,Mathematics,BK-PH-013,Physics & Astronomy,borrow,4,2025-12-24
+MEM-0029,Mathematics,BK-MA-010,Mathematics,borrow,5,2026-01-01
+MEM-0029,Mathematics,BK-DS-010,Data Science & Statistics,bookmark,4,2026-03-02
+MEM-0029,Mathematics,BK-CS-009,Computer Science,rating,5,2026-03-26
+MEM-0029,Mathematics,BK-EE-013,Electrical & Electronics,borrow,2,2026-04-01
+MEM-0030,Physics,BK-HP-002,History & Philosophy,borrow,3,2025-08-10
+MEM-0030,Physics,BK-PH-006,Physics & Astronomy,borrow,5,2025-09-22
+MEM-0030,Physics,BK-MA-013,Mathematics,borrow,4,2025-11-05
+MEM-0030,Physics,BK-ME-013,Mechanical Engineering,borrow,3,2026-02-11
+MEM-0030,Physics,BK-HP-009,History & Philosophy,borrow,4,2026-02-22
+MEM-0030,Physics,BK-MA-001,Mathematics,borrow,5,2026-02-25
+MEM-0030,Physics,BK-MA-014,Mathematics,borrow,5,2026-02-28
+MEM-0030,Physics,BK-EE-014,Electrical & Electronics,borrow,5,2026-05-19
+MEM-0031,Economics & Business,BK-EC-001,Business & Economics,rating,4,2025-08-08
+MEM-0031,Economics & Business,BK-EC-002,Business & Economics,borrow,4,2025-08-20
+MEM-0031,Economics & Business,BK-DS-015,Data Science & Statistics,borrow,4,2025-09-16
+MEM-0031,Economics & Business,BK-DS-014,Data Science & Statistics,borrow,4,2025-09-17
+MEM-0031,Economics & Business,BK-AI-015,Artificial Intelligence & ML,bookmark,2,2025-11-09
+MEM-0031,Economics & Business,BK-EC-014,Business & Economics,borrow,5,2025-12-06
+MEM-0031,Economics & Business,BK-DS-001,Data Science & Statistics,rating,5,2026-02-04
+MEM-0031,Economics & Business,BK-EV-010,Environmental Science,rating,4,2026-02-27
+MEM-0032,Psychology,BK-DS-014,Data Science & Statistics,borrow,4,2025-09-06
+MEM-0032,Psychology,BK-LT-014,Literature & World Fiction,borrow,5,2025-09-09
+MEM-0032,Psychology,BK-EC-015,Business & Economics,borrow,3,2025-10-10
+MEM-0032,Psychology,BK-PS-007,Psychology & Cognitive Science,borrow,5,2025-11-11
+MEM-0032,Psychology,BK-LT-006,Literature & World Fiction,borrow,5,2025-11-14
+MEM-0032,Psychology,BK-PS-002,Psychology & Cognitive Science,borrow,5,2026-04-14
+MEM-0032,Psychology,BK-PS-012,Psychology & Cognitive Science,borrow,5,2026-04-23
+MEM-0033,Computer Science,BK-CS-013,Computer Science,borrow,5,2025-09-21
+MEM-0033,Computer Science,BK-CS-009,Computer Science,rating,4,2025-10-05
+MEM-0033,Computer Science,BK-DS-003,Data Science & Statistics,borrow,4,2025-10-15
+MEM-0033,Computer Science,BK-AI-007,Artificial Intelligence & ML,borrow,4,2025-10-27
+MEM-0033,Computer Science,BK-AI-001,Artificial Intelligence & ML,rating,5,2025-11-28
+MEM-0033,Computer Science,BK-HP-001,History & Philosophy,borrow,4,2025-12-19
+MEM-0033,Computer Science,BK-HP-010,History & Philosophy,bookmark,3,2025-12-20
+MEM-0033,Computer Science,BK-AI-006,Artificial Intelligence & ML,borrow,4,2026-02-14
+MEM-0033,Computer Science,BK-CS-004,Computer Science,borrow,4,2026-03-02
+MEM-0033,Computer Science,BK-MA-007,Mathematics,borrow,4,2026-03-27
+MEM-0034,Data Science & AI,BK-CS-004,Computer Science,borrow,3,2025-08-22
+MEM-0034,Data Science & AI,BK-AI-001,Artificial Intelligence & ML,borrow,5,2025-09-23
+MEM-0034,Data Science & AI,BK-DS-010,Data Science & Statistics,borrow,5,2025-10-13
+MEM-0034,Data Science & AI,BK-PS-005,Psychology & Cognitive Science,borrow,2,2025-10-16
+MEM-0034,Data Science & AI,BK-DS-015,Data Science & Statistics,borrow,5,2025-11-13
+MEM-0034,Data Science & AI,BK-DS-001,Data Science & Statistics,rating,4,2026-02-24
+MEM-0034,Data Science & AI,BK-PS-008,Psychology & Cognitive Science,borrow,2,2026-02-28
+MEM-0034,Data Science & AI,BK-PS-002,Psychology & Cognitive Science,rating,3,2026-04-02
+MEM-0034,Data Science & AI,BK-PS-003,Psychology & Cognitive Science,bookmark,3,2026-04-03
+MEM-0034,Data Science & AI,BK-DS-005,Data Science & Statistics,borrow,4,2026-04-24
+MEM-0034,Data Science & AI,BK-DS-008,Data Science & Statistics,borrow,5,2026-05-02
+MEM-0035,Electronics & Comm.,BK-EE-003,Electrical & Electronics,borrow,4,2025-08-14
+MEM-0035,Electronics & Comm.,BK-CS-001,Computer Science,borrow,4,2025-08-27
+MEM-0035,Electronics & Comm.,BK-PH-009,Physics & Astronomy,rating,4,2025-09-14
+MEM-0035,Electronics & Comm.,BK-CS-014,Computer Science,borrow,4,2025-09-28
+MEM-0035,Electronics & Comm.,BK-EE-001,Electrical & Electronics,rating,5,2025-09-30
+MEM-0035,Electronics & Comm.,BK-EE-009,Electrical & Electronics,rating,5,2025-11-25
+MEM-0035,Electronics & Comm.,BK-EE-005,Electrical & Electronics,rating,5,2025-12-13
+MEM-0035,Electronics & Comm.,BK-HP-003,History & Philosophy,borrow,2,2026-01-19
+MEM-0035,Electronics & Comm.,BK-CS-009,Computer Science,rating,4,2026-02-20
+MEM-0035,Electronics & Comm.,BK-HP-009,History & Philosophy,borrow,4,2026-03-02
+MEM-0035,Electronics & Comm.,BK-EE-008,Electrical & Electronics,bookmark,5,2026-05-12
+MEM-0036,Mechanical Engg.,BK-EE-010,Electrical & Electronics,rating,4,2025-10-16
+MEM-0036,Mechanical Engg.,BK-EV-005,Environmental Science,rating,4,2025-10-22
+MEM-0036,Mechanical Engg.,BK-PH-005,Physics & Astronomy,rating,4,2025-12-15
+MEM-0036,Mechanical Engg.,BK-EE-002,Electrical & Electronics,borrow,3,2025-12-21
+MEM-0036,Mechanical Engg.,BK-ME-006,Mechanical Engineering,borrow,5,2025-12-30
+MEM-0036,Mechanical Engg.,BK-PH-009,Physics & Astronomy,borrow,5,2026-01-19
+MEM-0036,Mechanical Engg.,BK-PH-006,Physics & Astronomy,borrow,5,2026-03-14
+MEM-0036,Mechanical Engg.,BK-PH-013,Physics & Astronomy,borrow,5,2026-03-22
+MEM-0036,Mechanical Engg.,BK-PH-002,Physics & Astronomy,borrow,5,2026-04-29
+MEM-0037,Mathematics,BK-DS-004,Data Science & Statistics,rating,5,2025-08-28
+MEM-0037,Mathematics,BK-EV-007,Environmental Science,bookmark,3,2025-11-05
+MEM-0037,Mathematics,BK-EV-006,Environmental Science,borrow,3,2025-12-08
+MEM-0037,Mathematics,BK-DS-002,Data Science & Statistics,borrow,5,2025-12-14
+MEM-0037,Mathematics,BK-MA-009,Mathematics,borrow,5,2025-12-28
+MEM-0037,Mathematics,BK-MA-007,Mathematics,borrow,5,2025-12-30
+MEM-0037,Mathematics,BK-DS-012,Data Science & Statistics,borrow,5,2026-01-09
+MEM-0037,Mathematics,BK-EC-002,Business & Economics,borrow,5,2026-02-26
+MEM-0037,Mathematics,BK-DS-014,Data Science & Statistics,borrow,5,2026-03-29
+MEM-0038,Physics,BK-MA-003,Mathematics,borrow,5,2025-08-12
+MEM-0038,Physics,BK-PH-014,Physics & Astronomy,borrow,5,2025-08-14
+MEM-0038,Physics,BK-MA-006,Mathematics,borrow,5,2025-09-19
+MEM-0038,Physics,BK-EE-003,Electrical & Electronics,borrow,4,2025-10-10
+MEM-0038,Physics,BK-MA-010,Mathematics,borrow,5,2025-10-19
+MEM-0038,Physics,BK-PH-006,Physics & Astronomy,rating,5,2025-10-30
+MEM-0038,Physics,BK-MA-011,Mathematics,borrow,5,2025-12-17
+MEM-0038,Physics,BK-MA-004,Mathematics,borrow,5,2026-03-11
+MEM-0038,Physics,BK-EV-013,Environmental Science,borrow,3,2026-04-15
+MEM-0038,Physics,BK-PH-008,Physics & Astronomy,rating,5,2026-04-29
+MEM-0039,Economics & Business,BK-HP-002,History & Philosophy,borrow,5,2025-09-20
+MEM-0039,Economics & Business,BK-EC-012,Business & Economics,rating,5,2025-10-05
+MEM-0039,Economics & Business,BK-EC-008,Business & Economics,borrow,4,2025-10-25
+MEM-0039,Economics & Business,BK-DS-010,Data Science & Statistics,borrow,5,2025-10-30
+MEM-0039,Economics & Business,BK-DS-007,Data Science & Statistics,borrow,5,2025-11-02
+MEM-0039,Economics & Business,BK-DS-014,Data Science & Statistics,borrow,4,2025-11-10
+MEM-0039,Economics & Business,BK-HP-015,History & Philosophy,borrow,3,2025-11-26
+MEM-0039,Economics & Business,BK-DS-001,Data Science & Statistics,rating,5,2026-04-01
+MEM-0039,Economics & Business,BK-DS-012,Data Science & Statistics,borrow,5,2026-05-02
+MEM-0040,Psychology,BK-PS-004,Psychology & Cognitive Science,rating,4,2025-10-04
+MEM-0040,Psychology,BK-LT-001,Literature & World Fiction,borrow,5,2025-12-21
+MEM-0040,Psychology,BK-EC-015,Business & Economics,borrow,4,2025-12-29
+MEM-0040,Psychology,BK-HP-014,History & Philosophy,borrow,4,2026-01-18
+MEM-0040,Psychology,BK-EC-002,Business & Economics,bookmark,5,2026-03-28
+MEM-0040,Psychology,BK-PS-011,Psychology & Cognitive Science,rating,4,2026-04-29
+MEM-0041,Computer Science,BK-CS-001,Computer Science,borrow,4,2025-09-08
+MEM-0041,Computer Science,BK-CS-011,Computer Science,rating,5,2025-09-27
+MEM-0041,Computer Science,BK-CS-013,Computer Science,borrow,5,2025-12-10
+MEM-0041,Computer Science,BK-HP-005,History & Philosophy,borrow,3,2025-12-18
+MEM-0041,Computer Science,BK-CS-004,Computer Science,borrow,5,2025-12-30
+MEM-0041,Computer Science,BK-DS-011,Data Science & Statistics,borrow,5,2026-01-11
+MEM-0041,Computer Science,BK-AI-007,Artificial Intelligence & ML,borrow,4,2026-01-31
+MEM-0041,Computer Science,BK-EC-003,Business & Economics,borrow,3,2026-02-03
+MEM-0041,Computer Science,BK-CS-014,Computer Science,borrow,5,2026-02-09
+MEM-0041,Computer Science,BK-CS-009,Computer Science,borrow,5,2026-02-15
+MEM-0041,Computer Science,BK-AI-013,Artificial Intelligence & ML,rating,5,2026-04-12
+MEM-0042,Data Science & AI,BK-MA-011,Mathematics,borrow,3,2025-09-13
+MEM-0042,Data Science & AI,BK-DS-013,Data Science & Statistics,borrow,5,2025-11-06
+MEM-0042,Data Science & AI,BK-DS-007,Data Science & Statistics,borrow,4,2025-12-23
+MEM-0042,Data Science & AI,BK-EC-011,Business & Economics,borrow,3,2026-01-18
+MEM-0042,Data Science & AI,BK-AI-010,Artificial Intelligence & ML,bookmark,5,2026-03-09
+MEM-0042,Data Science & AI,BK-DS-014,Data Science & Statistics,borrow,4,2026-03-16
+MEM-0042,Data Science & AI,BK-DS-008,Data Science & Statistics,borrow,5,2026-04-29
+MEM-0042,Data Science & AI,BK-PH-009,Physics & Astronomy,borrow,4,2026-05-06
+MEM-0043,Electronics & Comm.,BK-EE-011,Electrical & Electronics,bookmark,4,2025-08-11
+MEM-0043,Electronics & Comm.,BK-CS-011,Computer Science,borrow,5,2025-09-13
+MEM-0043,Electronics & Comm.,BK-EV-005,Environmental Science,borrow,2,2025-12-23
+MEM-0043,Electronics & Comm.,BK-CS-013,Computer Science,borrow,5,2026-01-10
+MEM-0043,Electronics & Comm.,BK-AI-012,Artificial Intelligence & ML,borrow,3,2026-04-29
+MEM-0043,Electronics & Comm.,BK-MA-009,Mathematics,borrow,5,2026-05-08
+MEM-0044,Mechanical Engg.,BK-LT-003,Literature & World Fiction,borrow,2,2025-09-14
+MEM-0044,Mechanical Engg.,BK-PH-011,Physics & Astronomy,bookmark,4,2025-10-20
+MEM-0044,Mechanical Engg.,BK-EE-011,Electrical & Electronics,borrow,4,2025-11-01
+MEM-0044,Mechanical Engg.,BK-MA-009,Mathematics,borrow,5,2025-12-27
+MEM-0044,Mechanical Engg.,BK-PH-005,Physics & Astronomy,borrow,5,2026-01-04
+MEM-0044,Mechanical Engg.,BK-PH-002,Physics & Astronomy,borrow,5,2026-02-20
+MEM-0044,Mechanical Engg.,BK-PH-010,Physics & Astronomy,borrow,5,2026-02-26
+MEM-0045,Mathematics,BK-DS-006,Data Science & Statistics,borrow,5,2025-11-11
+MEM-0045,Mathematics,BK-MA-013,Mathematics,borrow,5,2026-01-02
+MEM-0045,Mathematics,BK-MA-008,Mathematics,borrow,5,2026-02-06
+MEM-0045,Mathematics,BK-PS-007,Psychology & Cognitive Science,borrow,2,2026-02-12
+MEM-0045,Mathematics,BK-MA-001,Mathematics,borrow,4,2026-03-04
+MEM-0045,Mathematics,BK-MA-012,Mathematics,borrow,4,2026-05-03
+MEM-0046,Physics,BK-EC-012,Business & Economics,borrow,3,2025-08-22
+MEM-0046,Physics,BK-PH-002,Physics & Astronomy,bookmark,4,2025-08-27
+MEM-0046,Physics,BK-HP-015,History & Philosophy,borrow,4,2026-01-13
+MEM-0046,Physics,BK-HP-003,History & Philosophy,borrow,4,2026-01-27
+MEM-0046,Physics,BK-EC-006,Business & Economics,rating,3,2026-04-02
+MEM-0046,Physics,BK-EC-004,Business & Economics,borrow,3,2026-04-06
+MEM-0046,Physics,BK-MA-004,Mathematics,borrow,5,2026-04-14
+MEM-0046,Physics,BK-PH-008,Physics & Astronomy,borrow,5,2026-04-22
+MEM-0046,Physics,BK-HP-009,History & Philosophy,borrow,4,2026-05-04
+MEM-0047,Economics & Business,BK-LT-015,Literature & World Fiction,bookmark,4,2025-09-21
+MEM-0047,Economics & Business,BK-EC-012,Business & Economics,borrow,4,2025-10-14
+MEM-0047,Economics & Business,BK-EC-004,Business & Economics,rating,5,2025-10-15
+MEM-0047,Economics & Business,BK-DS-003,Data Science & Statistics,borrow,5,2025-10-29
+MEM-0047,Economics & Business,BK-EC-006,Business & Economics,rating,4,2025-11-28
+MEM-0047,Economics & Business,BK-EC-005,Business & Economics,bookmark,5,2025-12-22
+MEM-0047,Economics & Business,BK-DS-011,Data Science & Statistics,bookmark,5,2026-02-11
+MEM-0048,Psychology,BK-PS-012,Psychology & Cognitive Science,bookmark,5,2025-09-12
+MEM-0048,Psychology,BK-LT-003,Literature & World Fiction,borrow,5,2025-10-31
+MEM-0048,Psychology,BK-EC-014,Business & Economics,borrow,2,2026-01-02
+MEM-0048,Psychology,BK-EC-003,Business & Economics,borrow,5,2026-01-20
+MEM-0048,Psychology,BK-DS-006,Data Science & Statistics,rating,4,2026-02-17
+MEM-0048,Psychology,BK-HP-008,History & Philosophy,rating,4,2026-02-24
+MEM-0048,Psychology,BK-LT-010,Literature & World Fiction,rating,4,2026-04-04
+MEM-0048,Psychology,BK-LT-001,Literature & World Fiction,borrow,5,2026-05-07
+MEM-0049,Computer Science,BK-MA-013,Mathematics,borrow,3,2025-08-15
+MEM-0049,Computer Science,BK-AI-009,Artificial Intelligence & ML,borrow,5,2025-08-24
+MEM-0049,Computer Science,BK-CS-007,Computer Science,rating,4,2025-09-01
+MEM-0049,Computer Science,BK-CS-011,Computer Science,borrow,5,2025-09-09
+MEM-0049,Computer Science,BK-AI-001,Artificial Intelligence & ML,rating,4,2025-11-27
+MEM-0049,Computer Science,BK-CS-008,Computer Science,borrow,5,2026-01-12
+MEM-0049,Computer Science,BK-CS-006,Computer Science,borrow,5,2026-01-20
+MEM-0049,Computer Science,BK-MA-014,Mathematics,borrow,4,2026-02-08
+MEM-0049,Computer Science,BK-AI-007,Artificial Intelligence & ML,borrow,5,2026-02-19
+MEM-0049,Computer Science,BK-MA-006,Mathematics,bookmark,4,2026-03-25
+MEM-0049,Computer Science,BK-MA-015,Mathematics,borrow,4,2026-04-24
+MEM-0050,Data Science & AI,BK-AI-006,Artificial Intelligence & ML,borrow,5,2025-08-29
+MEM-0050,Data Science & AI,BK-PH-001,Physics & Astronomy,borrow,4,2025-09-19
+MEM-0050,Data Science & AI,BK-DS-006,Data Science & Statistics,rating,4,2025-09-21
+MEM-0050,Data Science & AI,BK-AI-015,Artificial Intelligence & ML,borrow,5,2025-11-11
+MEM-0050,Data Science & AI,BK-AI-004,Artificial Intelligence & ML,borrow,5,2025-11-13
+MEM-0050,Data Science & AI,BK-AI-010,Artificial Intelligence & ML,borrow,5,2026-03-02
+MEM-0050,Data Science & AI,BK-AI-011,Artificial Intelligence & ML,borrow,5,2026-03-20
+MEM-0050,Data Science & AI,BK-AI-009,Artificial Intelligence & ML,bookmark,5,2026-03-31
+MEM-0050,Data Science & AI,BK-AI-012,Artificial Intelligence & ML,borrow,4,2026-05-09
+MEM-0050,Data Science & AI,BK-AI-007,Artificial Intelligence & ML,bookmark,5,2026-05-17
+MEM-0051,Electronics & Comm.,BK-EE-006,Electrical & Electronics,bookmark,4,2025-08-11
+MEM-0051,Electronics & Comm.,BK-CS-015,Computer Science,borrow,4,2025-08-29
+MEM-0051,Electronics & Comm.,BK-PS-008,Psychology & Cognitive Science,borrow,3,2025-09-27
+MEM-0051,Electronics & Comm.,BK-MA-007,Mathematics,borrow,4,2025-10-06
+MEM-0051,Electronics & Comm.,BK-EE-010,Electrical & Electronics,rating,5,2025-10-25
+MEM-0051,Electronics & Comm.,BK-EE-004,Electrical & Electronics,rating,5,2025-11-19
+MEM-0051,Electronics & Comm.,BK-EE-011,Electrical & Electronics,borrow,5,2025-12-20
+MEM-0051,Electronics & Comm.,BK-EE-008,Electrical & Electronics,borrow,5,2026-01-01
+MEM-0051,Electronics & Comm.,BK-PS-001,Psychology & Cognitive Science,borrow,3,2026-03-01
+MEM-0051,Electronics & Comm.,BK-CS-005,Computer Science,bookmark,5,2026-04-13
+MEM-0051,Electronics & Comm.,BK-PS-010,Psychology & Cognitive Science,bookmark,4,2026-05-15
+MEM-0052,Mechanical Engg.,BK-MA-004,Mathematics,borrow,2,2025-09-06
+MEM-0052,Mechanical Engg.,BK-MA-008,Mathematics,bookmark,4,2025-10-05
+MEM-0052,Mechanical Engg.,BK-ME-011,Mechanical Engineering,borrow,5,2025-11-10
+MEM-0052,Mechanical Engg.,BK-MA-006,Mathematics,rating,3,2026-03-14
+MEM-0052,Mechanical Engg.,BK-PH-008,Physics & Astronomy,borrow,5,2026-03-15
+MEM-0052,Mechanical Engg.,BK-ME-005,Mechanical Engineering,rating,5,2026-03-26
+MEM-0052,Mechanical Engg.,BK-EV-011,Environmental Science,rating,5,2026-04-01
+MEM-0052,Mechanical Engg.,BK-PH-007,Physics & Astronomy,borrow,5,2026-04-21
+MEM-0052,Mechanical Engg.,BK-MA-012,Mathematics,rating,2,2026-05-30
+MEM-0053,Mathematics,BK-DS-002,Data Science & Statistics,borrow,5,2025-09-01
+MEM-0053,Mathematics,BK-DS-010,Data Science & Statistics,borrow,5,2025-09-25
+MEM-0053,Mathematics,BK-DS-014,Data Science & Statistics,bookmark,5,2025-11-08
+MEM-0053,Mathematics,BK-MA-004,Mathematics,borrow,5,2026-01-12
+MEM-0053,Mathematics,BK-MA-014,Mathematics,bookmark,4,2026-01-16
+MEM-0053,Mathematics,BK-CS-011,Computer Science,borrow,4,2026-04-06
+MEM-0053,Mathematics,BK-EE-006,Electrical & Electronics,borrow,3,2026-05-07
+MEM-0054,Physics,BK-PH-010,Physics & Astronomy,borrow,5,2025-08-26
+MEM-0054,Physics,BK-MA-015,Mathematics,borrow,5,2025-09-01
+MEM-0054,Physics,BK-MA-011,Mathematics,borrow,5,2025-09-05
+MEM-0054,Physics,BK-MA-009,Mathematics,borrow,5,2025-09-18
+MEM-0054,Physics,BK-MA-012,Mathematics,rating,4,2025-10-10
+MEM-0054,Physics,BK-MA-008,Mathematics,borrow,5,2025-10-16
+MEM-0054,Physics,BK-PH-005,Physics & Astronomy,borrow,4,2025-11-03
+MEM-0054,Physics,BK-EV-005,Environmental Science,borrow,3,2026-02-21
+MEM-0054,Physics,BK-ME-005,Mechanical Engineering,borrow,4,2026-03-06
+MEM-0055,Economics & Business,BK-HP-004,History & Philosophy,borrow,3,2025-10-27
+MEM-0055,Economics & Business,BK-HP-006,History & Philosophy,borrow,3,2026-01-29
+MEM-0055,Economics & Business,BK-EC-010,Business & Economics,borrow,4,2026-02-05
+MEM-0055,Economics & Business,BK-EC-007,Business & Economics,borrow,5,2026-03-04
+MEM-0055,Economics & Business,BK-EC-009,Business & Economics,borrow,5,2026-04-17
+MEM-0055,Economics & Business,BK-HP-002,History & Philosophy,rating,5,2026-05-14
+MEM-0056,Psychology,BK-EC-003,Business & Economics,borrow,4,2025-08-28
+MEM-0056,Psychology,BK-LT-001,Literature & World Fiction,borrow,5,2025-09-29
+MEM-0056,Psychology,BK-EC-009,Business & Economics,borrow,4,2025-10-13
+MEM-0056,Psychology,BK-EC-011,Business & Economics,borrow,4,2025-10-31
+MEM-0056,Psychology,BK-DS-003,Data Science & Statistics,borrow,4,2025-12-13
+MEM-0056,Psychology,BK-EC-001,Business & Economics,borrow,3,2026-02-25
+MEM-0056,Psychology,BK-EC-004,Business & Economics,bookmark,3,2026-04-12
+MEM-0056,Psychology,BK-LT-006,Literature & World Fiction,borrow,4,2026-05-27
+MEM-0057,Computer Science,BK-EE-013,Electrical & Electronics,rating,2,2025-09-17
+MEM-0057,Computer Science,BK-CS-015,Computer Science,borrow,4,2025-09-20
+MEM-0057,Computer Science,BK-CS-006,Computer Science,rating,4,2025-10-24
+MEM-0057,Computer Science,BK-AI-004,Artificial Intelligence & ML,borrow,5,2025-11-12
+MEM-0057,Computer Science,BK-CS-011,Computer Science,borrow,5,2026-01-26
+MEM-0057,Computer Science,BK-HP-015,History & Philosophy,bookmark,5,2026-02-19
+MEM-0057,Computer Science,BK-AI-002,Artificial Intelligence & ML,borrow,5,2026-03-01
+MEM-0057,Computer Science,BK-CS-003,Computer Science,bookmark,4,2026-03-20
+MEM-0057,Computer Science,BK-CS-009,Computer Science,borrow,4,2026-04-26
+MEM-0057,Computer Science,BK-AI-003,Artificial Intelligence & ML,borrow,5,2026-05-11
+MEM-0058,Data Science & AI,BK-AI-002,Artificial Intelligence & ML,borrow,5,2025-08-24
+MEM-0058,Data Science & AI,BK-DS-004,Data Science & Statistics,borrow,4,2025-10-26
+MEM-0058,Data Science & AI,BK-CS-002,Computer Science,bookmark,3,2025-11-02
+MEM-0058,Data Science & AI,BK-AI-008,Artificial Intelligence & ML,borrow,5,2025-12-11
+MEM-0058,Data Science & AI,BK-AI-013,Artificial Intelligence & ML,borrow,4,2025-12-20
+MEM-0058,Data Science & AI,BK-AI-004,Artificial Intelligence & ML,borrow,5,2026-02-01
+MEM-0058,Data Science & AI,BK-AI-015,Artificial Intelligence & ML,rating,5,2026-03-13
+MEM-0058,Data Science & AI,BK-DS-007,Data Science & Statistics,borrow,5,2026-04-13
+MEM-0058,Data Science & AI,BK-DS-014,Data Science & Statistics,borrow,5,2026-05-06
+MEM-0059,Electronics & Comm.,BK-PH-004,Physics & Astronomy,borrow,3,2025-09-26
+MEM-0059,Electronics & Comm.,BK-EV-009,Environmental Science,rating,4,2025-10-07
+MEM-0059,Electronics & Comm.,BK-EE-002,Electrical & Electronics,borrow,5,2025-11-17
+MEM-0059,Electronics & Comm.,BK-PH-015,Physics & Astronomy,borrow,4,2025-12-22
+MEM-0059,Electronics & Comm.,BK-EE-001,Electrical & Electronics,borrow,4,2026-02-18
+MEM-0059,Electronics & Comm.,BK-EE-007,Electrical & Electronics,borrow,5,2026-05-15
+MEM-0060,Mechanical Engg.,BK-AI-014,Artificial Intelligence & ML,borrow,4,2025-08-13
+MEM-0060,Mechanical Engg.,BK-EV-012,Environmental Science,rating,5,2025-09-28
+MEM-0060,Mechanical Engg.,BK-MA-002,Mathematics,bookmark,5,2025-10-06
+MEM-0060,Mechanical Engg.,BK-EV-001,Environmental Science,borrow,4,2025-10-23
+MEM-0060,Mechanical Engg.,BK-ME-015,Mechanical Engineering,borrow,4,2025-12-01
+MEM-0060,Mechanical Engg.,BK-EE-009,Electrical & Electronics,borrow,5,2025-12-10
+MEM-0060,Mechanical Engg.,BK-PH-001,Physics & Astronomy,borrow,5,2026-01-15
+MEM-0060,Mechanical Engg.,BK-PH-004,Physics & Astronomy,borrow,5,2026-04-04
+MEM-0061,Mathematics,BK-DS-009,Data Science & Statistics,borrow,5,2025-09-12
+MEM-0061,Mathematics,BK-CS-010,Computer Science,borrow,3,2025-09-26
+MEM-0061,Mathematics,BK-MA-014,Mathematics,borrow,5,2025-10-04
+MEM-0061,Mathematics,BK-DS-012,Data Science & Statistics,bookmark,4,2025-11-08
+MEM-0061,Mathematics,BK-MA-002,Mathematics,borrow,5,2026-02-23
+MEM-0061,Mathematics,BK-MA-009,Mathematics,borrow,5,2026-05-14
+MEM-0062,Physics,BK-PH-010,Physics & Astronomy,borrow,4,2025-08-17
+MEM-0062,Physics,BK-MA-003,Mathematics,borrow,5,2025-08-21
+MEM-0062,Physics,BK-MA-010,Mathematics,borrow,5,2025-08-23
+MEM-0062,Physics,BK-PH-001,Physics & Astronomy,rating,5,2025-09-07
+MEM-0062,Physics,BK-PH-004,Physics & Astronomy,borrow,5,2025-10-10
+MEM-0062,Physics,BK-MA-007,Mathematics,borrow,4,2025-12-03
+MEM-0062,Physics,BK-MA-014,Mathematics,rating,4,2025-12-29
+MEM-0062,Physics,BK-PH-002,Physics & Astronomy,borrow,4,2026-01-02
+MEM-0062,Physics,BK-PH-012,Physics & Astronomy,bookmark,4,2026-01-29
+MEM-0062,Physics,BK-EV-006,Environmental Science,borrow,3,2026-05-01
+MEM-0063,Economics & Business,BK-DS-013,Data Science & Statistics,borrow,5,2025-08-12
+MEM-0063,Economics & Business,BK-EC-006,Business & Economics,borrow,5,2025-09-24
+MEM-0063,Economics & Business,BK-EV-013,Environmental Science,borrow,3,2025-09-25
+MEM-0063,Economics & Business,BK-EC-013,Business & Economics,borrow,4,2025-10-08
+MEM-0063,Economics & Business,BK-DS-005,Data Science & Statistics,borrow,5,2025-10-12
+MEM-0063,Economics & Business,BK-DS-007,Data Science & Statistics,borrow,5,2025-10-13
+MEM-0063,Economics & Business,BK-DS-002,Data Science & Statistics,borrow,5,2025-10-31
+MEM-0063,Economics & Business,BK-EV-011,Environmental Science,borrow,5,2026-03-25
+MEM-0063,Economics & Business,BK-HP-010,History & Philosophy,borrow,5,2026-04-02
+MEM-0063,Economics & Business,BK-HP-007,History & Philosophy,borrow,4,2026-04-08
+MEM-0064,Psychology,BK-LT-001,Literature & World Fiction,borrow,5,2025-08-26
+MEM-0064,Psychology,BK-PS-015,Psychology & Cognitive Science,borrow,4,2025-10-10
+MEM-0064,Psychology,BK-PS-003,Psychology & Cognitive Science,borrow,5,2026-01-16
+MEM-0064,Psychology,BK-DS-001,Data Science & Statistics,borrow,3,2026-04-02
+MEM-0064,Psychology,BK-LT-014,Literature & World Fiction,borrow,5,2026-04-11
+MEM-0064,Psychology,BK-PS-002,Psychology & Cognitive Science,borrow,5,2026-04-18
+MEM-0065,Computer Science,BK-CS-012,Computer Science,borrow,5,2025-08-24
+MEM-0065,Computer Science,BK-HP-004,History & Philosophy,rating,3,2025-09-13
+MEM-0065,Computer Science,BK-MA-005,Mathematics,borrow,4,2025-09-26
+MEM-0065,Computer Science,BK-AI-006,Artificial Intelligence & ML,rating,5,2025-10-29
+MEM-0065,Computer Science,BK-MA-002,Mathematics,borrow,4,2025-11-10
+MEM-0065,Computer Science,BK-AI-014,Artificial Intelligence & ML,borrow,5,2025-12-23
+MEM-0065,Computer Science,BK-AI-007,Artificial Intelligence & ML,rating,4,2026-01-24
+MEM-0065,Computer Science,BK-CS-008,Computer Science,borrow,5,2026-04-04
+MEM-0066,Data Science & AI,BK-DS-006,Data Science & Statistics,rating,5,2025-10-14
+MEM-0066,Data Science & AI,BK-CS-014,Computer Science,borrow,4,2025-11-11
+MEM-0066,Data Science & AI,BK-DS-001,Data Science & Statistics,rating,5,2025-11-13
+MEM-0066,Data Science & AI,BK-DS-009,Data Science & Statistics,rating,5,2026-01-12
+MEM-0066,Data Science & AI,BK-CS-008,Computer Science,rating,4,2026-02-04
+MEM-0066,Data Science & AI,BK-EC-014,Business & Economics,borrow,5,2026-02-22
+MEM-0066,Data Science & AI,BK-DS-008,Data Science & Statistics,borrow,5,2026-02-25
+MEM-0066,Data Science & AI,BK-AI-003,Artificial Intelligence & ML,borrow,5,2026-03-12
+MEM-0066,Data Science & AI,BK-DS-013,Data Science & Statistics,borrow,5,2026-04-28
+MEM-0066,Data Science & AI,BK-EC-013,Business & Economics,borrow,4,2026-05-15
+MEM-0066,Data Science & AI,BK-EE-006,Electrical & Electronics,borrow,4,2026-05-27
+MEM-0067,Electronics & Comm.,BK-EE-003,Electrical & Electronics,borrow,5,2025-09-01
+MEM-0067,Electronics & Comm.,BK-PH-015,Physics & Astronomy,borrow,3,2025-09-10
+MEM-0067,Electronics & Comm.,BK-CS-012,Computer Science,borrow,5,2025-09-26
+MEM-0067,Electronics & Comm.,BK-EE-014,Electrical & Electronics,borrow,5,2025-09-28
+MEM-0067,Electronics & Comm.,BK-AI-012,Artificial Intelligence & ML,borrow,4,2025-10-16
+MEM-0067,Electronics & Comm.,BK-CS-007,Computer Science,borrow,5,2025-11-06
+MEM-0067,Electronics & Comm.,BK-HP-006,History & Philosophy,rating,3,2025-11-14
+MEM-0067,Electronics & Comm.,BK-CS-008,Computer Science,borrow,5,2025-11-23
+MEM-0067,Electronics & Comm.,BK-EE-013,Electrical & Electronics,borrow,5,2026-01-27
+MEM-0067,Electronics & Comm.,BK-EE-010,Electrical & Electronics,borrow,5,2026-02-15
+MEM-0068,Mechanical Engg.,BK-ME-013,Mechanical Engineering,borrow,5,2025-08-11
+MEM-0068,Mechanical Engg.,BK-PH-015,Physics & Astronomy,borrow,5,2025-09-14
+MEM-0068,Mechanical Engg.,BK-PH-002,Physics & Astronomy,borrow,5,2025-11-18
+MEM-0068,Mechanical Engg.,BK-EV-005,Environmental Science,borrow,5,2025-12-07
+MEM-0068,Mechanical Engg.,BK-ME-009,Mechanical Engineering,borrow,5,2026-01-11
+MEM-0068,Mechanical Engg.,BK-ME-012,Mechanical Engineering,borrow,5,2026-01-14
+MEM-0068,Mechanical Engg.,BK-ME-001,Mechanical Engineering,borrow,4,2026-02-06
+MEM-0068,Mechanical Engg.,BK-EV-001,Environmental Science,borrow,3,2026-03-27
+MEM-0069,Mathematics,BK-DS-006,Data Science & Statistics,borrow,4,2025-08-11
+MEM-0069,Mathematics,BK-DS-010,Data Science & Statistics,borrow,5,2025-08-20
+MEM-0069,Mathematics,BK-MA-007,Mathematics,borrow,5,2025-09-20
+MEM-0069,Mathematics,BK-MA-010,Mathematics,rating,4,2025-10-24
+MEM-0069,Mathematics,BK-MA-006,Mathematics,borrow,5,2025-11-05
+MEM-0069,Mathematics,BK-DS-005,Data Science & Statistics,borrow,5,2025-12-08
+MEM-0069,Mathematics,BK-MA-014,Mathematics,rating,5,2025-12-29
+MEM-0069,Mathematics,BK-DS-008,Data Science & Statistics,borrow,5,2026-05-22
+MEM-0070,Physics,BK-PH-012,Physics & Astronomy,borrow,4,2025-08-26
+MEM-0070,Physics,BK-MA-014,Mathematics,borrow,5,2025-10-30
+MEM-0070,Physics,BK-MA-007,Mathematics,rating,5,2025-12-22
+MEM-0070,Physics,BK-MA-002,Mathematics,borrow,5,2025-12-28
+MEM-0070,Physics,BK-EE-002,Electrical & Electronics,borrow,4,2026-03-09
+MEM-0070,Physics,BK-DS-010,Data Science & Statistics,borrow,3,2026-05-06
+MEM-0071,Economics & Business,BK-EC-006,Business & Economics,borrow,5,2025-08-28
+MEM-0071,Economics & Business,BK-DS-009,Data Science & Statistics,borrow,5,2025-09-18
+MEM-0071,Economics & Business,BK-HP-010,History & Philosophy,borrow,3,2025-12-27
+MEM-0071,Economics & Business,BK-DS-002,Data Science & Statistics,borrow,5,2026-01-27
+MEM-0071,Economics & Business,BK-DS-011,Data Science & Statistics,borrow,4,2026-04-01
+MEM-0071,Economics & Business,BK-DS-006,Data Science & Statistics,borrow,4,2026-04-13
+MEM-0071,Economics & Business,BK-EV-001,Environmental Science,borrow,5,2026-04-26
+MEM-0072,Psychology,BK-PS-003,Psychology & Cognitive Science,rating,4,2025-09-07
+MEM-0072,Psychology,BK-LT-009,Literature & World Fiction,borrow,5,2025-09-18
+MEM-0072,Psychology,BK-EC-004,Business & Economics,rating,3,2025-11-06
+MEM-0072,Psychology,BK-DS-010,Data Science & Statistics,borrow,3,2025-12-23
+MEM-0072,Psychology,BK-LT-015,Literature & World Fiction,borrow,4,2026-02-08
+MEM-0072,Psychology,BK-AI-014,Artificial Intelligence & ML,borrow,4,2026-03-04
+MEM-0072,Psychology,BK-EC-009,Business & Economics,borrow,5,2026-04-01
+MEM-0072,Psychology,BK-DS-003,Data Science & Statistics,rating,4,2026-04-25
+MEM-0073,Computer Science,BK-DS-004,Data Science & Statistics,borrow,3,2025-08-16
+MEM-0073,Computer Science,BK-CS-010,Computer Science,borrow,4,2025-09-19
+MEM-0073,Computer Science,BK-CS-015,Computer Science,borrow,5,2025-12-24
+MEM-0073,Computer Science,BK-DS-015,Data Science & Statistics,rating,2,2026-01-14
+MEM-0073,Computer Science,BK-AI-008,Artificial Intelligence & ML,rating,5,2026-01-19
+MEM-0073,Computer Science,BK-AI-004,Artificial Intelligence & ML,borrow,5,2026-01-26
+MEM-0073,Computer Science,BK-AI-012,Artificial Intelligence & ML,bookmark,4,2026-04-13
+MEM-0073,Computer Science,BK-CS-001,Computer Science,borrow,4,2026-05-06
+MEM-0074,Data Science & AI,BK-AI-002,Artificial Intelligence & ML,rating,4,2025-09-08
+MEM-0074,Data Science & AI,BK-DS-003,Data Science & Statistics,borrow,5,2025-10-31
+MEM-0074,Data Science & AI,BK-AI-009,Artificial Intelligence & ML,borrow,4,2025-11-29
+MEM-0074,Data Science & AI,BK-MA-007,Mathematics,rating,4,2026-01-03
+MEM-0074,Data Science & AI,BK-AI-004,Artificial Intelligence & ML,borrow,5,2026-02-05
+MEM-0074,Data Science & AI,BK-AI-003,Artificial Intelligence & ML,borrow,5,2026-03-25
+MEM-0074,Data Science & AI,BK-CS-009,Computer Science,borrow,3,2026-05-04
+MEM-0074,Data Science & AI,BK-DS-006,Data Science & Statistics,borrow,5,2026-05-08
+MEM-0075,Electronics & Comm.,BK-CS-015,Computer Science,borrow,5,2025-08-21
+MEM-0075,Electronics & Comm.,BK-PS-005,Psychology & Cognitive Science,borrow,3,2025-10-21
+MEM-0075,Electronics & Comm.,BK-EE-004,Electrical & Electronics,borrow,5,2025-10-27
+MEM-0075,Electronics & Comm.,BK-PS-002,Psychology & Cognitive Science,bookmark,2,2025-11-03
+MEM-0075,Electronics & Comm.,BK-AI-003,Artificial Intelligence & ML,borrow,3,2025-11-14
+MEM-0075,Electronics & Comm.,BK-EE-006,Electrical & Electronics,borrow,5,2026-05-07
+MEM-0076,Mechanical Engg.,BK-PH-006,Physics & Astronomy,borrow,5,2025-10-18
+MEM-0076,Mechanical Engg.,BK-ME-003,Mechanical Engineering,borrow,5,2025-10-27
+MEM-0076,Mechanical Engg.,BK-EV-008,Environmental Science,rating,3,2025-11-10
+MEM-0076,Mechanical Engg.,BK-PH-014,Physics & Astronomy,borrow,5,2025-11-12
+MEM-0076,Mechanical Engg.,BK-ME-007,Mechanical Engineering,borrow,4,2025-11-19
+MEM-0076,Mechanical Engg.,BK-EV-012,Environmental Science,borrow,4,2025-11-26
+MEM-0076,Mechanical Engg.,BK-PH-005,Physics & Astronomy,borrow,5,2026-04-26
+MEM-0076,Mechanical Engg.,BK-ME-012,Mechanical Engineering,rating,5,2026-05-04
+MEM-0077,Mathematics,BK-DS-004,Data Science & Statistics,borrow,5,2025-08-12
+MEM-0077,Mathematics,BK-DS-010,Data Science & Statistics,borrow,5,2025-09-11
+MEM-0077,Mathematics,BK-MA-014,Mathematics,borrow,5,2025-09-25
+MEM-0077,Mathematics,BK-DS-012,Data Science & Statistics,bookmark,4,2025-11-05
+MEM-0077,Mathematics,BK-DS-006,Data Science & Statistics,borrow,5,2025-11-23
+MEM-0077,Mathematics,BK-DS-008,Data Science & Statistics,borrow,4,2026-01-11
+MEM-0077,Mathematics,BK-PH-015,Physics & Astronomy,borrow,5,2026-01-12
+MEM-0077,Mathematics,BK-DS-011,Data Science & Statistics,borrow,4,2026-03-16
+MEM-0078,Physics,BK-EE-012,Electrical & Electronics,borrow,4,2025-09-07
+MEM-0078,Physics,BK-MA-009,Mathematics,borrow,4,2025-09-26
+MEM-0078,Physics,BK-PH-001,Physics & Astronomy,rating,4,2025-09-30
+MEM-0078,Physics,BK-MA-003,Mathematics,borrow,4,2025-11-22
+MEM-0078,Physics,BK-MA-008,Mathematics,borrow,5,2025-12-16
+MEM-0078,Physics,BK-AI-001,Artificial Intelligence & ML,borrow,3,2025-12-17
+MEM-0078,Physics,BK-MA-001,Mathematics,bookmark,4,2026-02-02
+MEM-0079,Economics & Business,BK-PH-011,Physics & Astronomy,borrow,2,2025-09-04
+MEM-0079,Economics & Business,BK-PH-013,Physics & Astronomy,borrow,4,2025-09-11
+MEM-0079,Economics & Business,BK-DS-014,Data Science & Statistics,borrow,5,2025-09-26
+MEM-0079,Economics & Business,BK-EV-014,Environmental Science,borrow,4,2025-09-30
+MEM-0079,Economics & Business,BK-PH-008,Physics & Astronomy,rating,2,2025-10-12
+MEM-0079,Economics & Business,BK-EV-004,Environmental Science,rating,3,2025-10-24
+MEM-0079,Economics & Business,BK-DS-011,Data Science & Statistics,bookmark,5,2025-12-07
+MEM-0079,Economics & Business,BK-PH-002,Physics & Astronomy,borrow,3,2026-01-11
+MEM-0079,Economics & Business,BK-DS-009,Data Science & Statistics,borrow,4,2026-01-29
+MEM-0079,Economics & Business,BK-DS-007,Data Science & Statistics,borrow,5,2026-04-03
+MEM-0080,Psychology,BK-PS-013,Psychology & Cognitive Science,borrow,5,2025-08-19
+MEM-0080,Psychology,BK-LT-013,Literature & World Fiction,borrow,4,2025-10-07
+MEM-0080,Psychology,BK-LT-005,Literature & World Fiction,rating,5,2025-10-31
+MEM-0080,Psychology,BK-PS-005,Psychology & Cognitive Science,rating,5,2025-11-18
+MEM-0080,Psychology,BK-HP-005,History & Philosophy,borrow,3,2025-12-03
+MEM-0080,Psychology,BK-EC-014,Business & Economics,rating,2,2025-12-18
+MEM-0080,Psychology,BK-LT-012,Literature & World Fiction,borrow,5,2025-12-26
+MEM-0080,Psychology,BK-LT-001,Literature & World Fiction,borrow,4,2026-04-22
+MEM-0080,Psychology,BK-EC-003,Business & Economics,borrow,3,2026-05-19
