@@ -27,8 +27,8 @@ Last updated: 2026-12-21
   4. `Project_Report.pdf` (1.09 MB, visually verified)
 - [x] Documentation complete: `README.md`, `VIVA_GUIDE.md`, `PROJECT_STATUS.md`.
 
-## Remaining External Tasks (Requires User Authorization / Tooling)
+## Completed Deployment & Remaining Optional Items
 - [x] **Git & GitHub repository:** Public repo created and pushed to `https://github.com/vardanpitroda-jpg/bookwise-ai-library-management`.
-- [ ] **GitHub Actions CI workflow activation:** Workflow template stored at `docs/ci.yml` because the default GitHub OAuth session lacks the `workflow` scope. Refresh with `gh auth refresh -s workflow` (or copy into `.github/workflows/ci.yml` in the GitHub UI) to enable CI runs.
-- [ ] **Streamlit Community Cloud live URL:** Deploy from the student's public GitHub repo (`Main file: app.py`, Python 3.12) at https://share.streamlit.io, then open and verify the live URL and update `README.md`.
-- [ ] **Report cover placeholders:** Replace `[Enter Full Student Name]`, enrollment number, college, and faculty guide placeholders inside `scripts/generate_report.py` and regenerate `Project_Report.pdf`.
+- [x] **Streamlit Community Cloud live URL:** Deployed and verified live at `https://bookwise-ai-library-management-h343ueyrhcjsbvmnep8cmh.streamlit.app/` (`main`, `app.py`, Python 3.12, no secrets).
+- [ ] **GitHub Actions CI workflow activation (optional):** Workflow template stored at `docs/ci.yml` because the default GitHub OAuth session lacked the `workflow` scope. Run `gh auth refresh -s workflow` or copy into `.github/workflows/ci.yml` on GitHub web to enable CI runs.
+- [ ] **Report cover placeholders (optional):** Replace `[Enter Full Student Name]`, enrollment number, college, and faculty guide placeholders inside `scripts/generate_report.py` and regenerate `Project_Report.pdf` before final printing.

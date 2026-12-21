@@ -103,4 +103,5 @@ All student names, member codes (`MEM-0001`..), borrowing transactions, and inte
 
 ## 🌐 Live Demo
 
-- **Live Website URL:** *Pending deployment (update after Streamlit Community Cloud verification)*
+- **Live Website URL:** https://bookwise-ai-library-management-h343ueyrhcjsbvmnep8cmh.streamlit.app/
+- **Public GitHub Repository:** https://github.com/vardanpitroda-jpg/bookwise-ai-library-management
