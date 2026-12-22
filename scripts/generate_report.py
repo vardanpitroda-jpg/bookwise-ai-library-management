@@ -270,7 +270,9 @@ def build_report() -> Path:
         [Paragraph("College / University", styles["meta_label"]), Paragraph("[Enter College / University Name]", styles["meta_val"])],
         [Paragraph("Faculty Guide", styles["meta_label"]), Paragraph("[Enter Guide Name & Designation]", styles["meta_val"])],
         [Paragraph("Submission Term", styles["meta_label"]), Paragraph("[Enter Month / Year]", styles["meta_val"])],
-        [Paragraph("Data Notice", styles["meta_label"]), Paragraph("100% synthetic fictional records; no real student PII or invented ISBNs.", styles["meta_val"])],
+        [Paragraph("GitHub Repository", styles["meta_label"]), Paragraph("https://github.com/vardanpitroda-jpg/bookwise-ai-library-management", styles["meta_val"])],
+        [Paragraph("Live Demo URL", styles["meta_label"]), Paragraph("https://bookwise-ai-library-management-h343ueyrhcjsbvmnep8cmh.streamlit.app/", styles["meta_val"])],
+        [Paragraph("License / Data Notice", styles["meta_label"]), Paragraph("MIT License • 100% synthetic fictional records; no real student PII or invented ISBNs.", styles["meta_val"])],
     ]
     meta_tbl = Table(meta_rows, colWidths=[4.8 * cm, 11.2 * cm])
     meta_tbl.setStyle(
@@ -469,7 +471,8 @@ def build_report() -> Path:
     story.append(
         Paragraph(
             "All screenshots below were captured directly from the live running Python/Streamlit application "
-            "(<code>http://localhost:8501</code>) with no mockups or synthetic UI renders.",
+            "(<code>http://localhost:8501</code>) with no mockups or synthetic UI renders. "
+            "Aligned dataset workbook: <code>BOOKWISE_AI_Reference_Dataset.xlsx</code> (see <code>docs/DATASET_CHANGES.md</code>).",
             styles["body"],
         )
     )
@@ -477,9 +480,11 @@ def build_report() -> Path:
         ("01_welcome.png", "Figure 1: Welcome & Quick Demo Login screen with isolated sandbox notice and safely disabled Admin sign-in."),
         ("02_dashboard.png", "Figure 2: Library Operations Dashboard displaying 6 live SQLite KPIs, Plotly charts, and Quick Actions."),
         ("03_catalog.png", "Figure 3: Searchable Book Catalog distinguishing titles from individual physical copies with category/availability filters."),
-        ("04_ai_recommendations.png", "Figure 4: AI Book Discovery showing genuine cosine similarity scores and shared TF-IDF term explanations."),
-        ("05_ai_evaluation.png", "Figure 5: AI Methodology & zero-leakage chronological holdout evaluation chart by academic department."),
-        ("06_circulation_admin.png", "Figure 6: Admin, sandbox controls, database integrity verification & audit history view."),
+        ("07_issue_return.png", "Figure 4: Issue & Return circulation workflow with eligibility check, borrowing limits, and calculated due date."),
+        ("04_ai_recommendations.png", "Figure 5: AI Book Discovery showing genuine cosine similarity scores and shared TF-IDF term explanations."),
+        ("05_ai_evaluation.png", "Figure 6: AI Methodology & zero-leakage chronological holdout evaluation metrics vs. random baseline."),
+        ("08_reports_charts.png", "Figure 7: Reports & Analytics interactive Plotly trends, department demand, and CSV export tabs."),
+        ("06_circulation_admin.png", "Figure 8: Admin, sandbox controls, database integrity verification & audit history view."),
     ]
     embedded_any = False
     for idx, (fname, cap) in enumerate(shots):

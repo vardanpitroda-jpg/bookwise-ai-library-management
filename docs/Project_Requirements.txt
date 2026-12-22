@@ -1,0 +1,35 @@
+BOOKWISE AI - SMART LIBRARY MANAGEMENT & AI BOOK RECOMMENDATIONS
+PROJECT REQUIREMENTS (Aligned with Implemented Application v1.0.0)
+
+PROJECT OBJECTIVE
+One working Python + Streamlit application with SQLite/SQLAlchemy persistence and a genuine Scikit-learn TF-IDF + Cosine Similarity recommendation engine. All catalog, member, and interaction records are synthetic/fictional academic demonstration data; no real student PII or privileged credentials are included.
+
+CORE MODULES (IMPLEMENTED)
+01 Dashboard: Live DB KPIs (180 titles, 521 active copies, 469 available, 77 active members, 48 active loans, 12 overdue), Plotly charts, and Quick Actions.
+02 Catalog: Title/author/category/keyword search, availability filter, card/table views, Book Details separating title metadata from unique accession-numbered physical copies, add/edit/archive (preserving loan history).
+03 Member Registry: 80 fictional student profiles across 8 departments (77 active, 3 inactive), academic year, enrollment date, active loans, history, reservations, and backend RBAC scoping.
+04 Issue/Return: Validated atomic (SQLite BEGIN IMMEDIATE) and idempotent physical-copy circulation with partial unique index ux_active_loan_per_copy, borrowing limits (4), 14-day loan period, overdue calculation, and INR 10/day demo fine ledger.
+05 Reservations: FIFO priority queue, duplicate-prevention partial unique index ux_active_reservation_member_book, 3-day pickup hold window, automatic handoff on return/cancellation.
+06 AI Recommendations: Fitted Scikit-learn TfidfVectorizer (1-2 n-grams, 5,000 terms, sublinear TF, L2 norm) + Cosine Similarity on library_recommendation_dataset.csv, similar-book lookup, personalized centroid, cold-start form, live availability filter, and shared n-gram explanations.
+07 Analytics & Reports: Monthly issue/return trends, popular categories, department demand, inventory/member/overdue/reservations/AI examples reports, interactive Plotly charts, CSV downloads.
+08 Administration & Audit: Role simulation (Demo Librarian / Demo Student) enforced server-side, policy rules summary, database integrity & stock reconciliation check, sandbox reset, and full audit history.
+09 Quick Demo: Password-free guest entry with isolated temporary SQLite database per visitor session. Persistent Admin login stays safely disabled unless configured via environment secrets.
+
+VERIFIED DATA ALIGNMENT
+- library_recommendation_dataset.csv: 180 unique titles across 12 categories (single source of truth for SQLite seeding and TF-IDF fitting).
+- member_interactions_dataset.csv: 672 synthetic chronological interactions across 80 fictional members (generated independently from department affinities for zero-leakage holdout evaluation).
+- BOOKWISE_AI_Reference_Dataset.xlsx: Regenerated directly from the final deployed CSVs and deterministic copy counts.
+- ISBNs intentionally omitted (no invented real ISBNs).
+
+TECH STACK
+Python 3.12+ (verified on Python 3.12 cloud & 3.14 local), Streamlit, SQLAlchemy 2.x, SQLite, Pandas, NumPy, Scikit-learn, Plotly, ReportLab, Pillow, Pytest, Ruff, Streamlit Community Cloud.
+
+MANDATORY FACULTY SUBMISSION FILES (AT REPO ROOT)
+1. app.py — Main runnable entry point (plus supporting src/, scripts/, tests/ modules)
+2. library_recommendation_dataset.csv — Actual TF-IDF training input
+3. requirements.txt — Tested dependency list
+4. Project_Report.pdf — Final report with genuine running-app screenshots and measured metrics
+
+PUBLIC LINKS
+- GitHub Repository: https://github.com/vardanpitroda-jpg/bookwise-ai-library-management
+- Live Demo (Streamlit Cloud): https://bookwise-ai-library-management-h343ueyrhcjsbvmnep8cmh.streamlit.app/

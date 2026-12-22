@@ -34,10 +34,14 @@ At the repository root:
 3. `requirements.txt` — Python dependencies
 4. `Project_Report.pdf` — Academic project report with genuine running UI screenshots
 
-Additional supporting docs & data:
-- `member_interactions_dataset.csv` — Separately documented synthetic chronological interaction log for zero-leakage ML evaluation
+Additional supporting docs, license & synchronized workbook:
+- `BOOKWISE_AI_Reference_Dataset.xlsx` — 4-sheet formatted academic workbook regenerated directly from the deployed CSVs (formulas + chart)
+- `member_interactions_dataset.csv` — Synthetic chronological interaction log for zero-leakage ML evaluation
+- `docs/DATASET_CHANGES.md` — Documents final dataset alignment vs. pre-development starter template
+- `docs/Student_Project_Brief.md` & `docs/Project_Requirements.txt` — Aligned brief and technical specification
 - `VIVA_GUIDE.md` — Concise viva Q&A and 5-minute demonstration script
 - `PROJECT_STATUS.md` — Verification & milestone log
+- `LICENSE` — MIT License
 
 ---
 
